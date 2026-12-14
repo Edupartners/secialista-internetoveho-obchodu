@@ -4,15 +4,15 @@
 
 ## Termíny a formy studia 2027
 - Rekvalifikace hrazená Úřadem práce: 1. 2. – 19. 3. 2027, 201 hodin, cca 3–4 dny v týdnu, Praha (Podolská 401/50) a Ostrava (Raisova 889/5) s možností online připojení. Cena 49 000 Kč, Úřad práce hradí až 100 %.
-- Online studium přes micek.academy: 11. 2. – 15. 6. 2027, 20 živých online setkání a závěrečný den v Praze, zkouška profesní kvalifikace a 12měsíční členství v ceně. 20 000 Kč při platbě předem, nebo 5 splátek po 4 000 Kč (prvních 15 přihlášených), poté 5 000 Kč.
+- Online forma pro samoplátce: 11. 2. – 15. 6. 2027, 20 živých online setkání a závěrečný den v Praze, zkouška profesní kvalifikace a 12měsíční členství v ceně. Pořadatelem je vždy Edu Partners s.r.o., micek.academy je studijní platforma kurzu. 20 000 Kč při platbě předem, nebo 5 splátek po 4 000 Kč (prvních 15 přihlášených), poté 5 000 Kč.
 
 ## Obsah
 Start projektu, ekonomie e-shopu, marketing, tvorba webu a e-shopu (WordPress, Elementor PRO, Shoptet, Shopify), administrativa, online marketing (SEO, PPC, sociální sítě), analytika (GA4, GTM), legislativa, AI nástroje.
 
 ## Odkazy
 - Web kurzu: https://specialista-internetoveho-obchodu.cz/
-- Online studium: https://micek.academy/
-- Ceník micek.academy: https://micek.academy/cenik
+- Studijní platforma kurzu (studijní podpora, samoplátci): https://micek.academy/
+- Ceník pro samoplátce: https://micek.academy/cenik
 - Standard kvalifikace 66-043-N: https://www.narodnikvalifikace.cz/kvalifikace-1469
 - Edu Partners: https://www.edu-partners.cz/
 
