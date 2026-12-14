@@ -1,7 +1,7 @@
 # Specialista/ka internetového obchodu — landing page
 
 Statická landing page (čistý HTML/CSS/JS, bez buildu, bez frameworku) pro kurz
-„Specialista/ka internetového obchodu [2026 Edition]“.
+„Specialista/ka internetového obchodu [2027 Edition]“.
 
 ## Soubory
 
