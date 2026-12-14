@@ -116,3 +116,24 @@ document.addEventListener('click', function (e) {
     gtag('event', 'klik_email', { link_text: label });
   }
 });
+
+// Cookie lišta: GA4 se načte až po souhlasu
+(function () {
+  var bar = document.getElementById('cookieBar');
+  if (!bar) return;
+  var KEY = 'ep_cookie_consent';
+  function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+  function show() { bar.hidden = false; requestAnimationFrame(function () { bar.classList.add('is-visible'); }); }
+  function hide() { bar.classList.remove('is-visible'); setTimeout(function () { bar.hidden = true; }, 250); }
+  if (!get()) setTimeout(show, 600);
+  document.getElementById('cookieAccept').addEventListener('click', function () {
+    set('all'); hide(); if (window.loadGA) window.loadGA();
+  });
+  document.getElementById('cookieDecline').addEventListener('click', function () {
+    var was = get(); set('necessary'); hide();
+    if (was === 'all') { window.location.reload(); }
+  });
+  var re = document.getElementById('cookieReopen');
+  if (re) re.addEventListener('click', show);
+})();

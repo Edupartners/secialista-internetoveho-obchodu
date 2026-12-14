@@ -2,8 +2,20 @@
 <html lang="cs">
 <head>
 <meta charset="UTF-8">
-<!-- Google Analytics 4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-FHEJKN412G"></script>
+<!-- Google Analytics 4 – spouští se až po souhlasu z cookie lišty -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.loadGA = function () {
+    if (window.__gaLoaded) return; window.__gaLoaded = true;
+    var sc = document.createElement('script'); sc.async = true;
+    sc.src = 'https://www.googletagmanager.com/gtag/js?id=G-FHEJKN412G';
+    document.head.appendChild(sc);
+    gtag('js', new Date());
+    gtag('config', 'G-FHEJKN412G');
+  };
+  try { if (localStorage.getItem('ep_cookie_consent') === 'all') window.loadGA(); } catch (e) {}
+</script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -850,9 +862,25 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <div class="wrap">Edu Partners s.r.o. &middot; založeno 2011</div>
+    <div class="wrap">Edu Partners s.r.o. &middot; založeno 2011 &middot; <button type="button" class="cookie-reopen" id="cookieReopen">Nastavení cookies</button></div>
   </div>
 </footer>
+
+
+<!-- Cookie lišta -->
+<div class="cookie-bar" id="cookieBar" role="dialog" aria-live="polite" aria-label="Souhlas s cookies" hidden>
+  <div class="cookie-bar__icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.5A9 9 0 1 1 11.5 3a3 3 0 0 0 3.5 3.5 3 3 0 0 0 3.5 3.5 3 3 0 0 0 2.5 2.5z"/><circle cx="8.5" cy="10" r=".9" fill="currentColor"/><circle cx="14" cy="15" r=".9" fill="currentColor"/><circle cx="9" cy="15.5" r=".9" fill="currentColor"/></svg>
+  </div>
+  <div class="cookie-bar__text">
+    <p class="cookie-bar__title">Sušenky? Jen ty digitální.</p>
+    <p>Nekalorické a bez lepku. Pomáhají nám zjistit, které části webu čtete a které přeskakujete rychleji než obchodní podmínky. Žádné reklamy, žádné pronásledování po internetu, jen souhrnná čísla, abychom kurz mohli dělat lepší.</p>
+  </div>
+  <div class="cookie-bar__actions">
+    <button type="button" class="btn btn--lime" id="cookieAccept">Jasně, beru si</button>
+    <button type="button" class="cookie-bar__decline" id="cookieDecline">Jen nezbytné (držím dietu)</button>
+  </div>
+</div>
 
 <!-- Sticky mobile CTA -->
 <div class="sticky-cta" id="stickyCta">
