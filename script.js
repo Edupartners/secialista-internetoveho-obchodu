@@ -82,6 +82,7 @@ document.addEventListener('DOMContentLoaded', function () {
         })
         .then(function () {
           form.reset();
+          if (typeof window.gtag === 'function') { gtag('event', 'generate_lead', { form_id: 'regForm' }); }
           if (btn) { btn.textContent = 'Odesláno ✓'; }
           if (statusEl) {
             statusEl.textContent = 'Děkujeme! Ozveme se vám do 24 hodin.';
@@ -96,5 +97,22 @@ document.addEventListener('DOMContentLoaded', function () {
           }
         });
     });
+  }
+});
+
+// GA4: měření kliknutí na přihlášky (registrace probíhá mimo web, na portálu ÚP / micek.academy)
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href]');
+  if (!a || typeof window.gtag !== 'function') return;
+  var href = a.getAttribute('href') || '';
+  var label = (a.textContent || '').trim().slice(0, 80);
+  if (href.indexOf('up.gov.cz') !== -1) {
+    gtag('event', 'klik_prihlaska_up', { link_url: href, link_text: label });
+  } else if (href.indexOf('micek.academy') !== -1) {
+    gtag('event', 'klik_samoplatce', { link_url: href, link_text: label });
+  } else if (href.indexOf('tel:') === 0) {
+    gtag('event', 'klik_telefon', { link_text: label });
+  } else if (href.indexOf('mailto:') === 0) {
+    gtag('event', 'klik_email', { link_text: label });
   }
 });
