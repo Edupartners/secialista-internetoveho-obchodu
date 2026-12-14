@@ -3,8 +3,12 @@
 > Akreditovaný kurz e-commerce (MŠMT / MPO) připravující na zkoušku profesní kvalifikace Specialista/specialistka internetového obchodu, kód 66-043-N, úroveň EQF 5. Pořádá Edu Partners s.r.o. (IČO 28660757), škola digitální gramotnosti od roku 2011.
 
 ## Termíny a formy studia 2027
-- Rekvalifikace hrazená Úřadem práce: 1. 2. – 19. 3. 2027, 201 hodin, cca 3–4 dny v týdnu, Praha (Podolská 401/50) a Ostrava (Raisova 889/5) s možností online připojení. Cena 49 000 Kč, Úřad práce hradí až 100 %.
-- Online forma pro samoplátce: 11. 2. – 15. 6. 2027, 20 živých online setkání a závěrečný den v Praze, zkouška profesní kvalifikace a 12měsíční členství v ceně. Pořadatelem je vždy Edu Partners s.r.o., micek.academy je studijní platforma kurzu. 20 000 Kč při platbě předem, nebo 5 splátek po 4 000 Kč (prvních 15 přihlášených), poté 5 000 Kč.
+- Prezenčně (hrazeno Úřadem práce až 100 %): 1. 2. – 19. 3. 2027, 201 hodin, 3–4 dny v týdnu, Praha (Podolská 401/50) nebo Ostrava (Raisova 889/5). Cena 49 000 Kč.
+- Online (hrazeno Úřadem práce až 100 %): 1. 2. – 19. 3. 2027, 201 hodin živé online výuky. Cena 49 000 Kč.
+- Samoplátci, 4 měsíce online: 11. 2. – 15. 6. 2027, 20 živých online setkání a závěrečný den v Praze, zkouška profesní kvalifikace a 12měsíční členství v ceně. Pořadatelem je vždy Edu Partners s.r.o., micek.academy je studijní platforma kurzu. 20 000 Kč při platbě předem, nebo 5 splátek po 4 000 Kč (prvních 15 přihlášených), poté 5 000 Kč.
+
+## Co kurz přinese
+Žádanou dovednost v e-commerce s osvědčením 66-043-N, možnost pracovat z domova (zaměstnání nebo freelance) a vlastní rozpracovaný online produkt či e-shop.
 
 ## Obsah
 Start projektu, ekonomie e-shopu, marketing, tvorba webu a e-shopu (WordPress, Elementor PRO, Shoptet, Shopify), administrativa, online marketing (SEO, PPC, sociální sítě), analytika (GA4, GTM), legislativa, AI nástroje.
